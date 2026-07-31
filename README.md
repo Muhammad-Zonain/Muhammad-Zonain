@@ -24,7 +24,7 @@ The project helps technical teams create a reproducible release record containin
 - [Product website](https://muhammad-zonain.github.io/checkout-release-passport-consumer-proof/)
 - [GitHub Marketplace Action](https://github.com/marketplace/actions/checkout-release-passport)
 - [Main product repository](https://github.com/Muhammad-Zonain/checkout-release-passport)
-- [Independent consumer proof](https://github.com/Muhammad-Zonain/checkout-release-passport-consumer-proof)
+- [Separate-repository installation proof — static demo](https://github.com/Muhammad-Zonain/checkout-release-passport-consumer-proof)
 - [Latest public release](https://github.com/Muhammad-Zonain/checkout-release-passport/releases/tag/v0.3.0)
 
 ## Technical focus
