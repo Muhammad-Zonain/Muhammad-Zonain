@@ -24,7 +24,7 @@ The project helps technical teams create a reproducible release record containin
 - [Product website](https://muhammad-zonain.github.io/checkout-release-passport-consumer-proof/)
 - [GitHub Marketplace Action](https://github.com/marketplace/actions/checkout-release-passport)
 - [Main product repository](https://github.com/Muhammad-Zonain/checkout-release-passport)
-- [Separate-repository installation proof — static demo](https://github.com/Muhammad-Zonain/checkout-release-passport-consumer-proof)
+- [Separate-Repository Browser Acceptance Demo](https://github.com/Muhammad-Zonain/checkout-release-passport-consumer-proof)
 - [Latest public release](https://github.com/Muhammad-Zonain/checkout-release-passport/releases/tag/v0.3.0)
 
 ## Technical focus
@@ -55,9 +55,14 @@ My work combines software engineering, browser automation and GitHub-native rele
 
 ## Contact
 
-For product questions, installation scope or technical feedback:
+For a private checkout-evidence fit check or installation enquiry:
 
-- [Open an issue in the main repository](https://github.com/Muhammad-Zonain/checkout-release-passport/issues)
-- [Review the public product website](https://muhammad-zonain.github.io/checkout-release-passport-consumer-proof/)
+- [Email hello@transferverity.com](mailto:hello@transferverity.com?subject=Private%20Checkout%20Evidence%20Fit%20Check)
+- [LinkedIn](https://www.linkedin.com/in/muhammad-zonain-4ab27558/)
 
-Please do not send credentials, card data, customer information, cookies, private repository content or unredacted private URLs.
+For public product questions or reproducible non-sensitive bug reports:
+
+- [Open a GitHub issue](https://github.com/Muhammad-Zonain/checkout-release-passport/issues)
+
+Never send credentials, tokens, card data, cookies, customer information,
+private repository content, or unredacted private URLs.
