@@ -21,7 +21,7 @@ The project helps technical teams create a reproducible release record containin
 
 ## Public product and proof
 
-- [Product website](https://muhammad-zonain.github.io/checkout-release-passport-consumer-proof/)
+- [Product website](https://checkout.transferverity.com)
 - [GitHub Marketplace Action](https://github.com/marketplace/actions/checkout-release-passport)
 - [Main product repository](https://github.com/Muhammad-Zonain/checkout-release-passport)
 - [Separate-Repository Browser Acceptance Demo](https://github.com/Muhammad-Zonain/checkout-release-passport-consumer-proof)
